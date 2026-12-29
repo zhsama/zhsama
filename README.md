@@ -1,7 +1,7 @@
 # Hello World
 
 - 👋 Hi, I’m @zhsama
-- 👀 I’m interested in ai/ts.
+- 👀 I’m interested in ~AI/TS~ PL.
 
 ## 📮 How to Reach Me
 
